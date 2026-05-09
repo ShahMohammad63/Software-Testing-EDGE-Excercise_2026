@@ -1,1 +1,0 @@
-A collection of edge computing and AI-driven automation projects focused on low-latency processing, real-time analytics, distributed systems, and scalable deployment. Built to explore efficient data handling, intelligent decision-making, and seamless integration across cloud and edge environments.
